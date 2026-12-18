@@ -38,6 +38,7 @@ git pull
 |---|---|
 | The full 20-week plan | [docs/ROADMAP.md](docs/ROADMAP.md) |
 | The lessons | [docs/lessons/](docs/lessons/) |
+| PDFs to read offline | [literature/](literature/) |
 | Your code | `projects/`, one folder per week (you'll create this in Week 1) |
 
 ### Lessons
@@ -75,6 +76,8 @@ Anyone can clone the repo, but pushing needs an invite. Send me your GitHub user
 **Git**
 - [GitHub's Git cheat sheet](https://training.github.com/downloads/github-git-cheat-sheet/): keep this one open
 - [GitHub training manual](https://githubtraining.github.io/training-manual/): longer, with exercises
+
+Both are also in [literature/](literature/) as PDFs: the [cheat sheet](literature/GitHub%20Git%20Cheat%20Sheet%20-%20GitHub%20Cheatsheets.pdf) and the [training book](literature/GitHub%20Training%20Book.pdf). They're made by GitHub and shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 **C++**
 - [LearnCpp](https://www.learncpp.com/): the best free place to look up a concept
