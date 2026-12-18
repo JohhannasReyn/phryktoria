@@ -1,9 +1,9 @@
 # ROADMAP
-| :-----------------: |
+| --- |
 | Curriculum Overview |
-| :----------------------------- | :----: | :----------------------------------------------- | :------------------- | 
-| Phase |Weeks | Focus | Hardware |
 
+| Phase |Weeks | Focus | Hardware |
+|---|---|---|---|
 | 0. Setup | 1 | Windows toolchain, PlatformIO, first serial output | Arduino | 
 | 1. C++ foundations + Tinkercad | 2-5 | Language core, GPIO logic in simulation | Tinkercad, HackerRank | 
 | 2. Real hardware + sensors | 6-9 | UART, interrupts, I2C, sensor driver | Arduino, magnetometer | 
@@ -14,8 +14,8 @@
 
 ## Next Steps
 
-| :--: | :---: | :-: |
 │ Item │ Owner │ Due │
+|---|---|---|
 │ Create the GitHub repository and share access │ John  │ Before next session │
 │ Set up a HackerRank account and complete the first C++ basics track │ Connor │ Before next session │
 │ Watch the first assigned Bucky video segment on variables and control flow │ Connor │ Before next session │
