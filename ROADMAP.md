@@ -1,6 +1,8 @@
 # ROADMAP
-| --- |
-| Curriculum Overview |
+
+## ***Curriculum Overview***
+
+---
 
 | Phase |Weeks | Focus | Hardware |
 |---|---|---|---|
@@ -11,16 +13,17 @@
 | 4. LoRa messenger | 13-17 | Meshtastic as user, then custom firmware  | RAK4631 | 
 | 5. Integration | 18-20 | Single handheld, power, enclosure | Full build | 
 
-
 ## Next Steps
 
-│ Item │ Owner │ Due │
+---
+
+| Item | Owner | Due |
 |---|---|---|
-│ Create the GitHub repository and share access │ John  │ Before next session │
-│ Set up a HackerRank account and complete the first C++ basics track │ Connor │ Before next session │
-│ Watch the first assigned Bucky video segment on variables and control flow │ Connor │ Before next session │
-│ Build a PlatformIO project that prints over USB serial │ Connor │ Next session │
-│ Decide the board to buy, starting with a Pico-class board or equivalent │ Connor │ Next session, before any purchase │
+| Create the GitHub repository and share access | John  | Before next session |
+| Set up a HackerRank account and complete the first C++ basics track | Connor | Before next session |
+| Watch the first assigned Bucky video segment on variables and control flow | Connor | Before next session |
+| Build a PlatformIO project that prints over USB serial | Connor | Next session |
+| Decide the board to buy, starting with a Pico-class board or equivalent | Connor | Next session, before any purchase |
 
 Each session includes a 10-15 minute lesson and a 15-minute hands-on exercise. The remaining time covers review, debugging, and the next assignment.
 
