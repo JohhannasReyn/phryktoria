@@ -69,6 +69,8 @@ git commit -m "Print a message over serial"
 git push -u origin connor/week-01
 ```
 
+When you're ready for me to look at it, open the repo on GitHub, click **Compare & pull request**, and describe what you did and what gave you trouble. I'll review it, and once I approve it we'll merge it into `main`.
+
 Anyone can clone the repo, but pushing needs an invite. Send me your GitHub username and accept the invitation when it arrives. Until then, commit locally and push later.
 
 ## Reference links
