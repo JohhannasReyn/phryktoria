@@ -2,8 +2,6 @@
 
 ## ***Curriculum Overview***
 
----
-
 | Phase |Weeks | Focus | Hardware |
 |---|---|---|---|
 | 0. Setup | 1 | Windows toolchain, PlatformIO, first serial output | Arduino | 
@@ -14,8 +12,6 @@
 | 5. Integration | 18-20 | Single handheld, power, enclosure | Full build | 
 
 ## Next Steps
-
----
 
 | Item | Owner | Due |
 |---|---|---|
